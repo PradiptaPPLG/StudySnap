@@ -1,0 +1,69 @@
+﻿./gradlew : 
+At line:1 char:92
++ ... 
+s\Android\Android 
+Studio\jbr'; ./gradlew 
+assembleDebug > 
+err.log 2>&1
++                      
+              ~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (:String) [],    
+ RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+A problem occurred 
+configuring project 
+':app'.
+> Using 
+kotlin.sourceSets DSL 
+to add Kotlin sources 
+is not allowed with 
+built-in Kotlin.
+  Kotlin source set 
+'debug' contains: [C:\U
+sers\user\StudioProject
+s\StudySnap\app\build\g
+enerated\ksp\debug\kotl
+in, C:\Users\user\Studi
+oProjects\StudySnap\app
+\build\generated\ksp\de
+bug\java]
+  Solution: Use 
+android.sourceSets DSL 
+instead.
+  For more 
+information, see https:
+//developer.android.com
+/r/tools/built-in-kotli
+n
+  To suppress this 
+error, set android.disa
+llowKotlinSourceSets=fa
+lse in 
+gradle.properties.
+
+* Try:
+> Run with 
+--stacktrace option to 
+get the stack trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights from 
+a Build Scan (powered 
+by Develocity).
+> Get more help at http
+s://help.gradle.org.
+
+BUILD FAILED in 1s

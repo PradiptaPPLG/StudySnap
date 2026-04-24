@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644481342375",
+    "project_id": "studysnap-2c846",
+    "storage_bucket": "studysnap-2c846.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644481342375:android:23157f6e871ff0ae247482",
+        "android_client_info": {
+          "package_name": "com.example.studysnap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOxYy1t9GgBRYKiYAIJL3j4FR25mu7UKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

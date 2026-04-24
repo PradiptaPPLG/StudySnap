@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudySnap">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".RegisterActivity" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity android:name=".ScheduleActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".SubjectsActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".SubjectDetailActivity"
+            android:parentActivityName=".SubjectsActivity" />
+
+        <activity
+            android:name=".PhotosActivity"
+            android:parentActivityName=".SubjectDetailActivity" />
+
+        <activity
+            android:name=".NotesActivity"
+            android:parentActivityName=".SubjectDetailActivity" />
+
+        <activity
+            android:name=".HomeworkActivity"
+            android:parentActivityName=".SubjectDetailActivity" />
+
+        <activity
+            android:name=".GradesActivity"
+            android:parentActivityName=".SubjectDetailActivity" />
+
+        <activity
+            android:name=".AttendanceActivity"
+            android:parentActivityName=".SubjectDetailActivity" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".StudyModeActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".agenda.AgendaActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".agenda.AddAgendaActivity"
+            android:parentActivityName=".agenda.AgendaActivity" />
+
+        <activity
+            android:name=".moneysnap.AddExpenseActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".moneysnap.ShoppingNotesActivity"
+            android:parentActivityName=".MainActivity" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.studysnap.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

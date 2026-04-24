@@ -1,0 +1,14 @@
+﻿
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/StudyModeAct
+ivity.kt:583:9 
+Conflicting overloads:
+  fun StatItem(label: 
+String, value: String, 
+valueColor: Color = ...): 
+Unit
+  
+
+

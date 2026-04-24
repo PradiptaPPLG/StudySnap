@@ -1,0 +1,21 @@
+﻿
+e: file:///C:/Users/user/S
+tudioProjects/StudySnap/ap
+p/src/main/java/com/exampl
+e/studysnap/PhotosActivity
+.kt:145:33 Unresolved 
+reference 'Builder'.
+e: file:///C:/Users/user/S
+tudioProjects/StudySnap/ap
+p/src/main/java/com/exampl
+e/studysnap/PhotosActivity
+.kt:205:17 Unresolved 
+reference 'Dialog'.
+e: file:///C:/Users/user/S
+tudioProjects/StudySnap/ap
+p/src/main/java/com/exampl
+e/studysnap/ProfileActivit
+y.kt:368:42 Unresolved 
+reference 'shadow'.
+
+

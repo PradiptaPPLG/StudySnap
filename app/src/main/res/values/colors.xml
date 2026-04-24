@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  StudySnap Premium Color Palette            -->
+    <!--  Indigo → Violet → Coral Gradient Scheme    -->
+    <!-- ═══════════════════════════════════════════ -->
+
+    <!-- Material Design 3 Core -->
+    <color name="md_theme_light_primary">#4F46E5</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E0E7FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#1E1B4B</color>
+
+    <color name="md_theme_light_secondary">#8B5CF6</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#EDE9FE</color>
+    <color name="md_theme_light_onSecondaryContainer">#2E1065</color>
+
+    <color name="md_theme_light_tertiary">#F97316</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+
+    <color name="md_theme_light_error">#DC2626</color>
+    <color name="md_theme_light_background">#F8F9FC</color>
+    <color name="md_theme_light_onBackground">#1E1B2E</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1E1B2E</color>
+    <color name="md_theme_light_surfaceVariant">#EEF0F6</color>
+    <color name="md_theme_light_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_light_outline">#79747E</color>
+
+    <!-- Brand Colors -->
+    <color name="brand_primary">#4F46E5</color>
+    <color name="brand_primary_light">#E0E7FF</color>
+    <color name="brand_primary_dark">#3730A3</color>
+    <color name="brand_secondary">#8B5CF6</color>
+
+    <!-- Gradient Endpoints -->
+    <color name="gradient_start">#4F46E5</color>
+    <color name="gradient_mid">#7C3AED</color>
+    <color name="gradient_end">#8B5CF6</color>
+    <color name="gradient_warm_start">#F97316</color>
+    <color name="gradient_warm_end">#F59E0B</color>
+
+    <!-- Semantic Colors -->
+    <color name="bg_main">#F8F9FC</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_variant">#EEF0F6</color>
+    <color name="text_title">#1E1B2E</color>
+    <color name="text_body">#4B5563</color>
+    <color name="text_caption">#6B7280</color>
+
+    <!-- Subject Colors -->
+    <color name="subject_math">#4F46E5</color>
+    <color name="subject_science">#059669</color>
+    <color name="subject_english">#DB2777</color>
+    <color name="subject_programming">#2563EB</color>
+
+    <!-- Card Section Tints -->
+    <color name="card_indigo_bg">#EEF2FF</color>
+    <color name="card_violet_bg">#F5F3FF</color>
+    <color name="card_emerald_bg">#ECFDF5</color>
+    <color name="card_coral_bg">#FFF7ED</color>
+    <color name="card_rose_bg">#FFF1F2</color>
+    <color name="card_amber_bg">#FFFBEB</color>
+
+    <color name="card_indigo_icon">#4F46E5</color>
+    <color name="card_violet_icon">#7C3AED</color>
+    <color name="card_emerald_icon">#059669</color>
+    <color name="card_coral_icon">#EA580C</color>
+    <color name="card_rose_icon">#E11D48</color>
+    <color name="card_amber_icon">#D97706</color>
+
+    <!-- Accent Strips -->
+    <color name="accent_strip_indigo">#4F46E5</color>
+    <color name="accent_strip_violet">#8B5CF6</color>
+    <color name="accent_strip_coral">#F97316</color>
+    <color name="accent_strip_teal">#14B8A6</color>
+    <color name="accent_strip_rose">#F43F5E</color>
+
+    <!-- Backward-compatible aliases -->
+    <color name="surface">#FFFFFF</color>
+    <color name="text_main">#1E1B2E</color>
+    <color name="text_primary">#1E1B2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="math_card">#EEF2FF</color>
+    <color name="accent_light">#EDE9FE</color>
+    <color name="warning">#F59E0B</color>
+    <color name="primary">#4F46E5</color>
+    <color name="secondary">#8B5CF6</color>
+    <color name="background">#F8F9FC</color>
+    <color name="white">#FFFFFF</color>
+</resources>

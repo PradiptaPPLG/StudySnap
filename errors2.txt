@@ -1,0 +1,74 @@
+﻿
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/AttendanceAc
+tivity.kt:366:17 Cannot 
+access 'fun 
+StatItem(label: String, 
+value: String, 
+valueColor: Color = ...): 
+Unit': it is private in 
+file.
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/AttendanceAc
+tivity.kt:367:17 Cannot 
+access 'fun 
+StatItem(label: String, 
+value: String, 
+valueColor: Color = ...): 
+Unit': it is private in 
+file.
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/AttendanceAc
+tivity.kt:368:17 Cannot 
+access 'fun 
+StatItem(label: String, 
+value: String, 
+valueColor: Color = ...): 
+Unit': it is private in 
+file.
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/AttendanceAc
+tivity.kt:369:17 Cannot 
+access 'fun 
+StatItem(label: String, 
+value: String, 
+valueColor: Color = ...): 
+Unit': it is private in 
+file.
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/ProfileActiv
+ity.kt:307:30 None of the 
+following candidates is 
+applicable:
+  fun Modifier.background(
+brush: Brush, shape: 
+Shape = ..., alpha: Float 
+= ...): Modifier
+  fun Modifier.background(
+color: Color, shape: 
+Shape = ...): Modifier
+> e: file:///C:/Users/user
+/StudioProjects/StudySnap/
+app/src/main/java/com/exam
+ple/studysnap/StudyFragmen
+t.kt:234:29 Only safe 
+(?.) or non-null asserted 
+(!!.) calls are allowed 
+on a nullable receiver of 
+type 
+'ListenerRegistration?'.
+  
+  FAILURE: Build failed 
+with an exception.
+
+

@@ -1,0 +1,17 @@
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/AttendanceActivity.kt:366:17 Cannot access 'fun StatItem(label: String, value: String, valueColor: Color = ...): Unit': it is private in file.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/AttendanceActivity.kt:367:17 Cannot access 'fun StatItem(label: String, value: String, valueColor: Color = ...): Unit': it is private in file.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/AttendanceActivity.kt:368:17 Cannot access 'fun StatItem(label: String, value: String, valueColor: Color = ...): Unit': it is private in file.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/AttendanceActivity.kt:369:17 Cannot access 'fun StatItem(label: String, value: String, valueColor: Color = ...): Unit': it is private in file.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:145:21 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:145:21 Function invocation 'AlertDialog(...)' expected.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:145:21 This material API is experimental and is likely to change or to be removed in the future.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:145:33 Unresolved reference 'Builder'.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:147:46 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:147:49 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:205:17 Unresolved reference 'Dialog'.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/PhotosActivity.kt:206:21 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/ProfileActivity.kt:306:30 None of the following candidates is applicable:
+fun Modifier.background(brush: Brush, shape: Shape = ..., alpha: Float = ...): Modifier
+fun Modifier.background(color: Color, shape: Shape = ...): Modifier
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/ProfileActivity.kt:368:42 Unresolved reference 'shadow'.
+e: file:///C:/Users/user/StudioProjects/StudySnap/app/src/main/java/com/example/studysnap/StudyFragment.kt:234:29 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ListenerRegistration?'.
